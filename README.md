@@ -15,16 +15,22 @@ A Flask web app that detects pneumonia from chest X-ray images. Upload an X-ray,
 - Architecture: Convolutional Neural Network (CNN)
 - Framework: TensorFlow / Keras
 - Input: 500x500 grayscale X-ray images
-- Accuracy: [ ]%
 
+:::writing{variant="standard" id="72183"}
 ## Screenshots
 
-### Home Page
-![Home Page](screenshots/home.png)
+### 1. Home Page
 
-### Prediction Result
-![Prediction Result](screenshots/result.png)
+![Home Page](./screenshots/home.png)
 
+### 2. Image Upload
+
+![Image Upload](./screenshots/upload.jpeg)
+
+### 3. Prediction Result
+
+![Prediction Result](./screenshots/result.png)
+:::
 ## Project Structure
 
 ```
