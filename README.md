@@ -16,7 +16,7 @@ A Flask web app that detects pneumonia from chest X-ray images. Upload an X-ray,
 - Framework: TensorFlow / Keras
 - Input: 500x500 grayscale X-ray images
 
-:::writing{variant="standard" id="72183"}
+
 ## Screenshots
 
 ### 1. Home Page
@@ -25,7 +25,7 @@ A Flask web app that detects pneumonia from chest X-ray images. Upload an X-ray,
 
 ### 2. Image Upload
 
-![Image Upload](./screenshots/upload.jpeg)
+![Image Upload](./screenshots/upload.png)
 
 ### 3. Prediction Result
 
