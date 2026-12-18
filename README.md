@@ -23,7 +23,7 @@ A Flask web app that detects pneumonia from chest X-ray images. Upload an X-ray,
 ![Home Page](screenshots/home.png)
 
 ### Prediction Result
-![Prediction Result](screenshots/result_pneumonia.png)
+![Prediction Result](screenshots/result.png)
 
 ## Project Structure
 
